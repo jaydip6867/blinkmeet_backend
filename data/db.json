@@ -1,0 +1,146 @@
+{
+  "users": [
+    {
+      "id": "usr-admin-1",
+      "friendCode": "BM-VSNNJW",
+      "name": "Platform Admin",
+      "email": "admin@blinkmeet.app",
+      "passwordHash": "cf3f372b57c92470d44c7848b3c4707c:32b2b52de8ea93463a6cd165575265df75b690057d1ef1a79c4aa3f15ff054599809bb1ac980ee71b5854aeef24c8ca103a39a5d5fb60d5c4a747d38fe868716",
+      "role": "admin",
+      "status": "active",
+      "isDemo": false,
+      "country": "United States",
+      "city": "San Francisco",
+      "avatarColor": "#3b2d7d",
+      "bio": "BlinkMeet trust & safety administrator.",
+      "preferences": {
+        "topic": "Any",
+        "showOnlineStatus": true,
+        "allowTypingIndicator": true
+      },
+      "blockedUsers": [],
+      "createdAt": "2026-12-21T07:06:00.519Z"
+    },
+    {
+      "id": "usr-demo-1",
+      "friendCode": "BM-C8DPSK",
+      "name": "Alex Rivera",
+      "email": "alex@blinkmeet.app",
+      "passwordHash": "25de38d218c216c59161de80ba628222:28b5a17f2aa76836a3844327ce7c372212d16f660c2e6555e2e23f39703a2a14d929c2890c0d415f7a3dca0e6d3f1b666a936b3383ac95ec7a2fbba35d9817c6",
+      "role": "user",
+      "status": "active",
+      "isDemo": true,
+      "country": "Canada",
+      "city": "Toronto",
+      "avatarColor": "#4f46e5",
+      "bio": "Always down to chat about tech, music, and travel.",
+      "preferences": {
+        "topic": "Technology",
+        "showOnlineStatus": true,
+        "allowTypingIndicator": true
+      },
+      "blockedUsers": [],
+      "createdAt": "2026-12-21T07:06:00.519Z"
+    },
+    {
+      "id": "usr-demo-2",
+      "friendCode": "BM-R89LZ2",
+      "name": "Maya Lin",
+      "email": "maya@blinkmeet.app",
+      "passwordHash": "a48dffc8bb3c8d290e2e703aa954f082:35d3e578caed9b54b79e0c09228604ddc7d7139b28bebe61b4e959447d71b78bc9aff30e25e75df9fa9b289334f7efb269fd05003beefa8c60e04d3917f68ad6",
+      "role": "user",
+      "status": "active",
+      "isDemo": true,
+      "country": "United Kingdom",
+      "city": "London",
+      "avatarColor": "#0d9488",
+      "bio": "Coffee enthusiast & late-night design thinker.",
+      "preferences": {
+        "topic": "Any",
+        "showOnlineStatus": true,
+        "allowTypingIndicator": true
+      },
+      "blockedUsers": [],
+      "createdAt": "2026-12-21T07:06:00.519Z"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "notif-1",
+      "userId": "usr-demo-1",
+      "type": "profile_view",
+      "title": "Profile Viewed",
+      "body": "Maya Lin (London, United Kingdom) viewed your profile.",
+      "link": "/profile-views",
+      "read": false,
+      "createdAt": "2026-12-21T07:06:00.519Z"
+    },
+    {
+      "id": "notif-2",
+      "userId": "usr-demo-1",
+      "type": "message",
+      "title": "New Message",
+      "body": "Maya Lin sent you a direct message.",
+      "link": "/messages",
+      "read": false,
+      "createdAt": "2026-12-21T07:06:00.519Z"
+    },
+    {
+      "id": "notif-3",
+      "userId": "usr-demo-2",
+      "type": "profile_view",
+      "title": "Profile Viewed",
+      "body": "Alex Rivera (Toronto, Canada) viewed your profile.",
+      "link": "/profile-views",
+      "read": false,
+      "createdAt": "2026-12-21T07:06:00.519Z"
+    }
+  ],
+  "profileViews": [
+    {
+      "id": "view-1",
+      "viewedUserId": "usr-demo-1",
+      "viewerId": "usr-demo-2",
+      "createdAt": "2026-12-21T07:06:00.519Z"
+    },
+    {
+      "id": "view-2",
+      "viewedUserId": "usr-demo-2",
+      "viewerId": "usr-demo-1",
+      "createdAt": "2026-12-21T07:06:00.519Z"
+    }
+  ],
+  "directMessages": [
+    {
+      "id": "dm-1",
+      "senderId": "usr-demo-2",
+      "recipientId": "usr-demo-1",
+      "text": "Hey Alex! Saw your profile — would love to chat about tech sometime.",
+      "read": false,
+      "createdAt": "2026-12-21T07:06:00.519Z"
+    }
+  ],
+  "reports": [
+    {
+      "id": "rep-101",
+      "reporterId": "usr-demo-1",
+      "reportedUserId": "usr-demo-2",
+      "reason": "Sample review item (demo)",
+      "details": "Pre-seeded example report for Admin Dashboard preview.",
+      "status": "resolved",
+      "actionTaken": "Reviewed — no violation",
+      "createdAt": "2026-12-21T07:06:00.519Z"
+    }
+  ],
+  "contacts": [],
+  "resetTokens": {},
+  "friendRequests": [],
+  "friendships": [],
+  "activities": [],
+  "settings": {
+    "maxMessagesPerMinute": 25,
+    "allowNewRegistrations": true,
+    "maintenanceMode": false,
+    "profanityFilterEnabled": true
+  }
+}
