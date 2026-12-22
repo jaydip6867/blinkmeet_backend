@@ -134,7 +134,7 @@ const getPlatformSettings = async () => {
         profanityFilterEnabled: true,
       },
     },
-    { upsert: true, new: true, setDefaultsOnInsert: true }
+    { upsert: true, returnDocument: "after", setDefaultsOnInsert: true }
   ).lean();
 };
 
@@ -329,7 +329,7 @@ export function createRouter() {
             createdAt: now(),
           },
         },
-        { upsert: true, new: true }
+        { upsert: true, returnDocument: "after" }
       );
 
       const mailResult = await sendVerificationEmail({
@@ -745,7 +745,7 @@ export function createRouter() {
             user = await User.findOneAndUpdate(
               { id: legacyFirebaseUser.id, authProvider: "local" },
               { $set: { authProvider: "firebase", firebaseUid: decodedToken.uid } },
-              { new: true }
+              { returnDocument: "after" }
             ).lean();
           }
         }
@@ -967,7 +967,7 @@ export function createRouter() {
         user = await User.findOneAndUpdate(
           { id: user.id },
           { $set: updates },
-          { new: true }
+          { returnDocument: "after" }
         ).lean();
 
         await recordActivity(req, {
@@ -1199,7 +1199,7 @@ export function createRouter() {
         {
           $set: { code, expiresAt, attempts: 0, createdAt: now() },
         },
-        { upsert: true, new: true }
+        { upsert: true, returnDocument: "after" }
       );
 
       const mailResult = await sendPasswordResetEmail({
@@ -1411,7 +1411,7 @@ export function createRouter() {
         const updatedUser = await User.findOneAndUpdate(
           { id: req.user.id },
           { $set: updates },
-          { new: true, runValidators: true }
+          { returnDocument: "after", runValidators: true }
         ).lean();
 
         await recordActivity(req, {
@@ -2330,7 +2330,7 @@ export function createRouter() {
             viewerId: req.user.id,
           },
         },
-        { upsert: true, new: true }
+        { upsert: true, returnDocument: "after" }
       );
 
       const loc = [req.user.city, req.user.country]
@@ -2751,7 +2751,7 @@ export function createRouter() {
       const updatedUser = await User.findOneAndUpdate(
         { id: target.id },
         { $set: { status } },
-        { new: true }
+        { returnDocument: "after" }
       ).lean();
 
       if (status !== "active") {
@@ -2855,7 +2855,7 @@ export function createRouter() {
         ? await Report.findOneAndUpdate(
           { id: report.id },
           { $set: updates },
-          { new: true }
+          { returnDocument: "after" }
         ).lean()
         : report;
 
@@ -2926,7 +2926,7 @@ export function createRouter() {
       const updatedSettings = await Setting.findOneAndUpdate(
         { key: "platform" },
         { $set: updates },
-        { new: true, upsert: true }
+        { returnDocument: "after", upsert: true }
       ).lean();
 
       const changedSettings = Object.keys(updates).filter(
