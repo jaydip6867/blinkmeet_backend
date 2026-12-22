@@ -1,0 +1,20 @@
+# Firebase Admin SDK credentials
+*firebase-adminsdk*.json
+
+# Dependencies
+node_modules/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Uploaded user media
+uploads/
+
+# Logs and runtime files
+logs/
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db

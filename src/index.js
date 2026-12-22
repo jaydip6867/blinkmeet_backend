@@ -17,6 +17,7 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const PORT = process.env.PORT || 4000;
 
 const app = express();
+app.set("trust proxy", 1);
 
 // Profile image upload directory
 const UPLOADS_DIR = path.join(__dirname, "..", "uploads");
